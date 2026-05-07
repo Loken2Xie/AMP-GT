@@ -1,0 +1,42 @@
+# ---------- 深度学习框架 ----------
+torch==2.6.0+cu118
+torchvision==0.21.0+cu118
+torchaudio==2.6.0+cu118
+
+# ---------- 图神经网络 ----------
+torch_geometric
+torch_scatter
+
+# ---------- 蛋白质语言模型 (ESM-2 / ESMFold) ----------
+fair-esm==2.0.1
+transformers         # fair-esm 内部需要
+tokenizers           # transformers 需要
+
+# ---------- 数据处理与科学计算 ----------
+numpy
+pandas
+scipy
+biopython
+scikit-learn
+
+# ---------- 可视化 ----------
+matplotlib
+seaborn
+umap-learn
+logomaker            # 如果你画了序列logo，保留；若没用可删
+
+# ---------- 解释性分析 ----------
+shap                 # 如果用了 SHAP 分析，保留；若没用可删
+
+# ---------- AMP 专用特征工具 ----------
+modlamp              # 用于计算电荷、疏水矩等，可能用到
+mdtraj               # 可能用于处理 PDB/结构
+
+# ---------- 进度条 ----------
+tqdm
+
+# ---------- 其他辅助 ----------
+pyyaml
+einops
+cloudpickle
+fsspec
